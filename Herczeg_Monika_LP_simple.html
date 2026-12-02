@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, minimum-scale=1.0">
+<title>Herczeg Mónika | Bankfüggetlen hitelszakértő – Milion Financial</title>
+<meta name="description" content="Herczeg Mónika bankfüggetlen hitelszakértő, Milion Financial. Lakáshitel, hitelkiváltás, támogatások és önerő-tervezés – díjmentes hitelközvetítés. 5,0 csillag, 22 Google-értékelés.">
+<link href="https://fonts.googleapis.com/css2?family=Glegoo:wght@400;700&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green: #4cac69; --green-mid: #3a9558; --green-dark: #2d7a45;
+    --slate: #324354; --slate-soft: #3e5268;
+    --gray: #6B7B8D; --gray-lt: #A8B4BE;
+    --offwhite: #eef0f0; --card: #f6f7f7;
+    --text: #324354; --muted: #4e6478;
+    --border: rgba(46,64,83,0.10);
+    --gold: #C9A14A; --star: #FBBC04;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 100% !important; max-width: 100% !important;
+    overflow-x: hidden !important; overflow-y: auto;
+    margin: 0 !important; padding: 0 !important;
+    scroll-behavior: smooth;
+  }
+  body { background: #fff; color: var(--text); font-family: 'Open Sans', sans-serif; font-size: 16px; line-height: 1.7; font-weight: 400; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+
+  /* full-bleed sávok (GHL oszlopból is kitörnek) */
+  .band { width: 100vw; margin-left: calc(-50vw + 50%); }
+  .c { max-width: 1100px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); }
+
+  /* gombok */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--green); color: #fff; font-weight: 700; font-size: .86rem; letter-spacing: .05em; text-transform: uppercase; padding: 16px 30px; border-radius: 6px; text-decoration: none; border: 2px solid var(--green); cursor: pointer; transition: background .2s, transform .15s, box-shadow .2s; font-family: inherit; }
+  .btn:hover { background: var(--green-mid); border-color: var(--green-mid); transform: translateY(-1px); box-shadow: 0 10px 24px rgba(76,172,105,.28); }
+  .btn-ghost { background: transparent; color: var(--green-mid); }
+  .btn-ghost:hover { background: var(--green); color: #fff; }
+  .btn-white { background: #fff; border-color: #fff; color: var(--green-dark); }
+  .btn-white:hover { background: #f1f7f3; border-color: #f1f7f3; }
+  .btn svg { width: 16px; height: 16px; }
+  .phone-link { font-weight: 600; color: var(--green-mid); text-decoration: none; white-space: nowrap; }
+  .phone-link:hover { text-decoration: underline; }
+
+  h2 { font-family: 'Glegoo', serif; font-weight: 400; font-size: clamp(1.8rem, 3.2vw, 2.6rem); line-height: 1.2; color: var(--text); }
+  h2 em { font-style: italic; color: var(--green-mid); }
+  .kicker { font-size: .72rem; letter-spacing: .24em; text-transform: uppercase; font-weight: 700; color: var(--green-mid); margin-bottom: 12px; }
+  .lead { margin-top: 12px; color: var(--muted); max-width: 60ch; }
+  .sec { padding: 88px 0; }
+  .sec-head { text-align: center; max-width: 720px; margin: 0 auto 44px; }
+  .sec-head .lead { margin-left: auto; margin-right: auto; }
+  .stars { color: var(--star); letter-spacing: 2px; line-height: 1; }
+
+  /* HEADER */
+  .hdr { position: sticky; top: 0; z-index: 40; background: #fff; border-bottom: 1px solid var(--border); }
+  .hdr-in { height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .brand img { height: 46px; width: auto; }
+  .brand b { display: block; font-family: 'Glegoo', serif; font-size: 1.02rem; color: var(--slate); line-height: 1.2; }
+  .brand span { font-size: .66rem; letter-spacing: .12em; text-transform: uppercase; color: var(--gray); font-weight: 600; }
+  .hdr-right { display: flex; align-items: center; gap: 20px; }
+  .hdr .btn { padding: 11px 20px; font-size: .74rem; }
+
+  /* HERO */
+  .hero { background: var(--slate); color: #fff; position: relative; overflow: hidden; }
+  .hero::before { content: ''; position: absolute; width: 760px; height: 760px; border-radius: 50%; right: -220px; top: -160px; background: radial-gradient(circle, rgba(76,172,105,.16) 0%, transparent 65%); pointer-events: none; }
+  .hero-in { position: relative; display: grid; grid-template-columns: 1.2fr .8fr; gap: 56px; align-items: center; padding-top: 76px; padding-bottom: 84px; }
+  .hero h1 { font-family: 'Glegoo', serif; font-weight: 400; font-size: clamp(2.1rem, 4.2vw, 3.4rem); line-height: 1.15; margin-bottom: 18px; }
+  .hero h1 em { font-style: italic; color: var(--green); }
+  .hero p.sub { font-size: 1.08rem; color: rgba(255,255,255,.85); max-width: 52ch; margin-bottom: 28px; }
+  .hero-ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
+  .hero-ctas .phone-link { color: #fff; }
+  .hero-trust { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 30px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.12); font-size: .88rem; color: rgba(255,255,255,.8); }
+  .hero-trust span { display: inline-flex; align-items: center; gap: 8px; }
+  .hero-trust b { color: #fff; }
+  .hero-trust .ck { width: 18px; height: 18px; border-radius: 50%; background: var(--green); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .hero-trust .ck svg { width: 10px; height: 10px; }
+  .hero-photo { position: relative; max-width: 360px; justify-self: center; width: 100%; }
+  .hero-photo img { width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: top; border-radius: 12px; display: block; box-shadow: 0 24px 50px rgba(0,0,0,.3); }
+  .hero-badge { position: absolute; left: -22px; bottom: 26px; background: #fff; color: var(--text); border-radius: 10px; padding: 12px 16px; box-shadow: 0 14px 34px rgba(0,0,0,.22); display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .hero-badge svg { width: 26px; height: 26px; flex-shrink: 0; }
+  .hero-badge strong { font-family: 'Glegoo', serif; font-size: 1.5rem; line-height: 1; }
+  .hero-badge small { display: block; font-size: .72rem; color: var(--gray); margin-top: 3px; }
+
+  /* VÉLEMÉNYEK */
+  .reviews { background: #fff; }
+  .rv-summary { display: inline-flex; align-items: center; gap: 12px; margin-top: 18px; text-decoration: none; color: var(--text); }
+  .rv-summary svg { width: 24px; height: 24px; }
+  .rv-summary strong { font-family: 'Glegoo', serif; font-size: 1.6rem; line-height: 1; }
+  .rv-summary span.n { font-size: .86rem; color: var(--gray); }
+  .rv-grid { columns: 3; column-gap: 20px; }
+  .rv { break-inside: avoid; display: inline-block; width: 100%; background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 22px 22px 20px; margin-bottom: 20px; }
+  .rv-top { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+  .av { width: 38px; height: 38px; border-radius: 50%; color: #fff; font-weight: 600; font-size: .86rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .rv-name { font-weight: 600; font-size: .92rem; line-height: 1.3; }
+  .rv-src { font-size: .74rem; color: var(--gray); }
+  .rv .stars { font-size: .9rem; margin-bottom: 8px; }
+  .rv p { font-size: .92rem; color: var(--muted); line-height: 1.65; }
+  .rv-foot { text-align: center; margin-top: 12px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+  .rv-more { display: none; }
+  .rv-link { font-size: .88rem; font-weight: 600; color: var(--green-mid); text-decoration: none; border-bottom: 1px solid rgba(58,149,88,.35); }
+
+  /* SZOLGÁLTATÁSOK */
+  .services { background: var(--offwhite); }
+  .svc-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .svc { background: #fff; border-radius: 12px; padding: 28px 24px 24px; display: flex; flex-direction: column; border: 1px solid var(--border); transition: transform .25s, box-shadow .25s; }
+  .svc:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(52,73,94,.1); }
+  .svc-ico { width: 48px; height: 48px; border-radius: 12px; background: rgba(76,172,105,.12); display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
+  .svc-ico svg { width: 24px; height: 24px; }
+  .svc h3 { font-family: 'Glegoo', serif; font-weight: 700; font-size: 1.15rem; line-height: 1.3; margin-bottom: 8px; }
+  .svc p { font-size: .9rem; color: var(--muted); line-height: 1.6; flex-grow: 1; margin-bottom: 20px; }
+  .svc .btn { padding: 12px 16px; font-size: .74rem; width: 100%; }
+  .svc-note { margin-top: 30px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .note-box { background: #fff; border-radius: 12px; padding: 22px 24px; border-left: 4px solid var(--green); font-size: .92rem; color: var(--muted); }
+  .note-box.gold { border-left-color: var(--gold); }
+  .note-box b { color: var(--text); display: block; font-family: 'Glegoo', serif; font-size: 1.05rem; margin-bottom: 4px; }
+
+  /* FOLYAMAT */
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; counter-reset: st; }
+  .step { position: relative; padding-top: 6px; }
+  .step-n { width: 46px; height: 46px; border-radius: 50%; background: var(--slate); color: #fff; font-family: 'Glegoo', serif; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; font-size: 1.1rem; }
+  .step h3 { font-family: 'Glegoo', serif; font-weight: 700; font-size: 1.15rem; margin-bottom: 6px; }
+  .step p { font-size: .93rem; color: var(--muted); }
+  .center-cta { text-align: center; margin-top: 44px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  .center-cta small { font-size: .85rem; color: var(--gray); }
+
+  /* RÓLAM */
+  .about { background: var(--offwhite); }
+  .about-in { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: center; }
+  .about-in img { width: 100%; max-width: 340px; aspect-ratio: 4/5; object-fit: cover; object-position: top; border-radius: 12px; display: block; justify-self: center; box-shadow: 0 18px 40px rgba(52,73,94,.18); }
+  .about-in p { color: var(--muted); margin-top: 14px; }
+  .quote { margin-top: 20px; padding: 16px 20px; background: #fff; border-left: 3px solid var(--gold); border-radius: 0 8px 8px 0; font-family: 'Glegoo', serif; font-style: italic; font-size: 1.04rem; color: var(--text); }
+  .about-ctas { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; }
+
+  /* KAPCSOLAT / ŰRLAP */
+  .contact { background: var(--slate); color: #fff; }
+  .contact-in { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+  .contact h2 { color: #fff; }
+  .contact h2 em { color: var(--green); }
+  .contact .lead { color: rgba(255,255,255,.78); }
+  .contact-list { list-style: none; margin-top: 28px; display: flex; flex-direction: column; gap: 14px; }
+  .contact-list a, .contact-list span { display: inline-flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; font-size: 1rem; }
+  .contact-list a:hover { color: var(--green); }
+  .contact-list .ic { width: 40px; height: 40px; border-radius: 10px; background: rgba(255,255,255,.08); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .contact-list svg { width: 18px; height: 18px; }
+  .contact-fine { margin-top: 26px; font-size: .8rem; color: rgba(255,255,255,.55); max-width: 46ch; }
+  .form-card { background: #fff; color: var(--text); border-radius: 12px; padding: 30px; box-shadow: 0 20px 60px rgba(0,0,0,.25); }
+  .form-card h3 { font-family: 'Glegoo', serif; font-size: 1.3rem; margin-bottom: 4px; }
+  .form-card > p { font-size: .88rem; color: var(--gray); margin-bottom: 20px; }
+  .field { margin-bottom: 14px; }
+  .field label { display: block; font-size: .7rem; letter-spacing: .07em; text-transform: uppercase; color: var(--gray); font-weight: 700; margin-bottom: 6px; }
+  .field input, .field select { width: 100%; font-family: inherit; font-size: .95rem; color: var(--text); background: var(--offwhite); border: 1px solid var(--border); border-radius: 6px; padding: 12px 13px; }
+  .field input:focus, .field select:focus { outline: none; border-color: var(--green); background: #fff; }
+  .field-check { display: flex; align-items: flex-start; gap: 9px; font-size: .8rem; color: var(--gray); line-height: 1.5; margin: 6px 0 18px; }
+  .field-check input { margin-top: 3px; }
+  .form-card .btn { width: 100%; }
+  .thanks { display: none; text-align: center; padding: 30px 6px; }
+  .thanks h3 { color: var(--green-mid); margin-bottom: 8px; }
+  .form-card.done form, .form-card.done > h3, .form-card.done > p { display: none; }
+  .form-card.done .thanks { display: block; }
+
+  /* FOOTER */
+  .ftr { background: #283746; color: rgba(255,255,255,.55); font-size: .8rem; padding: 30px 0 34px; }
+  .ftr-top { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px 24px; }
+  .ftr p.legal { margin-top: 14px; font-size: .74rem; color: rgba(255,255,255,.38); line-height: 1.6; max-width: 95ch; }
+
+  /* MOBIL ALSÓ CTA SÁV */
+  .mbar { display: none; }
+
+  @media (max-width: 1000px) {
+    .svc-grid { grid-template-columns: 1fr 1fr; }
+    .rv-grid { columns: 2; }
+  }
+  @media (max-width: 860px) {
+    .hero-in { grid-template-columns: 1fr; gap: 40px; padding-top: 56px; padding-bottom: 64px; }
+    .hero-photo { max-width: 300px; }
+    .hero-badge { left: auto; right: -12px; }
+    .about-in, .contact-in { grid-template-columns: 1fr; gap: 36px; }
+    .steps { grid-template-columns: 1fr; gap: 22px; }
+    .svc-note { grid-template-columns: 1fr; }
+    .hdr-phone { display: none; }
+  }
+  @media (max-width: 600px) {
+    body { padding-bottom: 72px !important; }
+    .sec { padding: 56px 0; }
+    .hdr-in { height: 64px; }
+    .brand img { height: 38px; }
+    .brand b { font-size: .9rem; }
+    .brand span { font-size: .58rem; }
+    .hdr .btn { display: none; }
+    .hero-ctas { flex-direction: column; align-items: stretch; text-align: center; }
+    .hero-trust { flex-direction: column; gap: 10px; }
+    .svc-grid { grid-template-columns: 1fr; }
+    .rv-grid { columns: 1; }
+    .rv-grid:not(.open) .rv:nth-child(n+4) { display: none; }
+    .rv-grid:not(.open) + .rv-foot .rv-more { display: inline-flex; }
+    .about-ctas { flex-direction: column; align-items: stretch; text-align: center; }
+    .form-card { padding: 24px 18px; }
+    .mbar { display: grid; grid-template-columns: 1fr 1.4fr; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: #fff; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); box-shadow: 0 -6px 20px rgba(0,0,0,.12); }
+    .mbar .btn { padding: 13px 10px; font-size: .74rem; }
+  }
+
+  #page-wrapper,.page-wrapper,.funnelish-page,.page-content-wrapper,[data-section],[data-element],.container,.container-fluid,.entry-content,.site-main,#content,#main {
+    max-width: 100% !important; width: 100% !important; padding: 0 !important; margin: 0 !important; box-sizing: border-box !important;
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="g-logo" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<!-- HEADER -->
+<header class="hdr band">
+  <div class="c hdr-in">
+    <a class="brand" href="#top">
+      <img src="https://assets.cdn.filesafe.space/1MqJAjW5c5vCvi8dG9Zt/media/69b04b3abfc81f6d8c4dfc5f.png" alt="Milion logo">
+      <div><b>Herczeg Mónika</b><span>Bankfüggetlen hitelszakértő</span></div>
+    </a>
+    <div class="hdr-right">
+      <a class="phone-link hdr-phone" href="tel:+36709307925">+36 70 930 7925</a>
+      <a class="btn" href="#kapcsolat">Ingyenes egyeztetés</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero band" id="top">
+  <div class="c hero-in">
+    <div>
+      <h1>Lakáshitel és otthonteremtés <em>bankfüggetlenül.</em></h1>
+      <p class="sub">Több bank ajánlatát hasonlítom össze helyetted, és végigkísérlek az első gondolattól a kulcsátadásig. A hitelközvetítés számodra díjmentes.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="#kapcsolat">Kérem az ingyenes egyeztetést</a>
+        <a class="phone-link" href="tel:+36709307925">vagy hívj: +36 70 930 7925</a>
+      </div>
+      <div class="hero-trust">
+        <span><span class="ck"><svg><use href="#i-check"/></svg></span><b>2012 óta</b>&nbsp;hitelszakértő</span>
+        <span><span class="ck"><svg><use href="#i-check"/></svg></span>Díjmentes hitelközvetítés</span>
+        <span><span class="ck"><svg><use href="#i-check"/></svg></span>Akkor is, ha még csak tervezel</span>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="https://admin.hitelnet.hu/users/data_sheet/20250130_DLS_websize-68.jpg" alt="Herczeg Mónika">
+      <a class="hero-badge" href="#velemenyek">
+        <svg><use href="#g-logo"/></svg>
+        <div><strong>5,0</strong> <span class="stars">★★★★★</span><small>22 Google-értékelés</small></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- VÉLEMÉNYEK (valódi Google-értékelések, szó szerint; frissítve: 2026. 12. 02.) -->
+<section class="sec reviews band" id="velemenyek">
+  <div class="c">
+    <div class="sec-head">
+      <p class="kicker">Ügyfeleim mondták</p>
+      <h2>Akik már <em>végigmentek az úton</em></h2>
+      <a class="rv-summary" href="https://www.google.com/maps/place/Herczeg+M%C3%B3nika+%E2%80%93+f%C3%BCggetlen+hitelszak%C3%A9rt%C5%91+,+Milion+Financial+Kft./@47.245419,16.5775724,17z/data=!4m8!3m7!1s0x476eb938ae736ae3:0x4de388042a035cd3!8m2!3d47.245419!4d16.5775724!9m1!1b1!16s%2Fg%2F11nqqx_259" target="_blank" rel="noopener">
+        <svg><use href="#g-logo"/></svg><strong>5,0</strong><span class="stars">★★★★★</span><span class="n">22 Google-értékelés</span>
+      </a>
+    </div>
+    <div class="rv-grid" id="rvGrid">
+      <div class="rv"><div class="rv-top"><span class="av" style="background:#4cac69">EA</span><div><div class="rv-name">Enikő Adorján-Kovács</div><div class="rv-src">Google-értékelés</div></div></div><div class="stars">★★★★★</div><p>Szívből ajánljuk! Nagyon precíz, alapos és megbízható segítséget kaptunk a hitelünk intézésében. Minden lépésnél számíthattunk rá, minden kérdésünkre készségesen és érthetően válaszolt, és végig éreztük, hogy valóban figyel ránk és az érdekeinket tartja szem előtt.<br>Nagyon kedves, türelmes és rendkívül profi! Az egész ügyintézést pedig sokkal könnyebbé és gördülékenyebbé tette számunkra. Nagyon hálásak vagyunk a segítségéért, és jó szívvel ajánljuk mindenkinek, aki hitelügyintézés előtt áll!</p></div>
+      <div class="rv"><div class="rv-top"><span class="av" style="background:#C9A14A">GB</span><div><div class="rv-name">Gusztáv Nándor Balázsfalvi</div><div class="rv-src">Google-értékelés</div></div></div><div class="stars">★★★★★</div><p>Sokan vannak, akik úgy gondolják, hogy nincs szükség hitelszakértőre. Az élet pedig azt mutatja, hogy igenis van rá szükség. Móni az elejétől a végéig ott volt mellettem a teljes folyamat során, mindenben segített, bármikor hívhattam, mindig a rendelkezésemre állt. Keressétek őt bizalommal!</p></div>
+      <div class="rv"><div class="rv-top"><span class="av" style="background:#3e5268">MK</span><div><div class="rv-name">Miklós Kiss</div><div class="rv-src">Google-értékelés</div></div></div><div class="stars">★★★★★</div><p>Nekem nagyon pozitív volt a benyomásom. Összeszedett, előre gondolkodó, szinte a gondolataimat kitaláló, nagyon ügyfélbarát hozzáállás. A megbeszélések utólagos összefoglalása pedig üdítően újszerű volt számomra. Maximálisan elégedett vagyok, és jó szívvel ajánlom mindenkinek!!</p></div>
+      <div class="rv"><div class="rv-top"><span class="av" style="background:#324354">BH</span><div><div class="rv-name">Bálint Horváth</div><div class="rv-src">Google-értékelés</div></div></div><div class="stars">★★★★★</div><p>Mónika rendkívül kedves, segítőkész volt velem, mikor az ügyfele lehettem. A kötelezőn felül, bőven többet tett azért, hogy tényleg a számomra legmegfelelőbb ajánlatot találja meg, teljesen személyre szabottan. Lakáshitel kapcsán kerültem vele kapcsolatba, a teljes folyamatot végig követte szinte a költözésig. Bárminemű fennakadás esetén az ügyintézésben, vagy idő közben felmerülő kérdésnél azonnal elérhető volt, néha még a szabadidejét is feláldozta, hogy segítsen a minél gyorsabb, gördülékenyebb megoldásban. Rengeteget segített, csak ajánlani tudom mindenkinek.</p></div>
+      <div class="rv"><div class="rv-top"><span class="av" style="background:#3a9558">VJ</span><div><div class="rv-name">Viktória Joó</div><div class="rv-src">Google-értékelés</div></div></div><div class="stars">★★★★★</div><p>Mónika rendkívül profi szakember! Széles látóköre, hatalmas tudása és segítőkészsége mellett gyors ügyintézése páratlan.<br>Bátran, jó szívvel ajánlom mindenkinek, aki hitelügyintézés előtt áll, kivételes a szakmájában!!!</p></div>
+      <div class="rv"><div class="rv-top"><span class="av" style="background:#C9A14A">TG</span><div><div class="rv-name">Tamás Gombai</div><div class="rv-src">Google-értékelés</div></div></div><div class="stars">★★★★★</div><p>Engem nehéz lenyűgözni mert körülményes vagyok, de Mónika minden fontos pillanatban ott volt. Nem túl közel, nem túl messze. Szép munka. 🤝</p></div>
+      <div class="rv"><div class="rv-top"><span class="av" style="background:#324354">ZZ</span><div><div class="rv-name">Zsanett Zsirai-Kiss</div><div class="rv-src">Google-értékelés</div></div></div><div class="stars">★★★★★</div><p>Nagyon felkészült, profi tanácsadó. Mindig rendelkezésre állt, és mindenben maximálisan tudott segíteni. Mindenkinek szívből ajánlom!</p></div>
+      <div class="rv"><div class="rv-top"><span class="av" style="background:#4cac69">AG</span><div><div class="rv-name">Alexandra Gacs</div><div class="rv-src">Google-értékelés</div></div></div><div class="stars">★★★★★</div><p>Rendkívül lelkiismeretes, precíz munkamorál, lendületes jellem és fáradhatatlan temperamentum jellemez!<br>Köszönöm szépen a rengeteg segítséged kedves Mónika!</p></div>
+    </div>
+    <div class="rv-foot">
+      <button type="button" class="btn btn-ghost rv-more" onclick="document.getElementById('rvGrid').classList.add('open')">További vélemények</button>
+      <a class="btn" href="#kapcsolat">Én is ilyen segítséget kérek</a>
+      <a class="rv-link" href="https://www.google.com/maps/place/Herczeg+M%C3%B3nika+%E2%80%93+f%C3%BCggetlen+hitelszak%C3%A9rt%C5%91+,+Milion+Financial+Kft./@47.245419,16.5775724,17z/data=!4m8!3m7!1s0x476eb938ae736ae3:0x4de388042a035cd3!8m2!3d47.245419!4d16.5775724!9m1!1b1!16s%2Fg%2F11nqqx_259" target="_blank" rel="noopener">Mind a 22 vélemény a Google-on &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- SZOLGÁLTATÁSOK -->
+<section class="sec services band" id="szolgaltatasok">
+  <div class="c">
+    <div class="sec-head">
+      <p class="kicker">Miben segítek?</p>
+      <h2>Válaszd ki, <em>hol tartasz most</em></h2>
+      <p class="lead">Bankfüggetlen tanácsadóként nem egy bank termékét ajánlom, hanem azt keresem, ami a te helyzetedhez a legjobban illik.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#3a9558" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11a3 3 0 1 0 6 0 3 3 0 0 0-6 0"/><path d="M17.7 16.7 13.4 21a2 2 0 0 1-2.8 0l-4.3-4.3a8 8 0 1 1 11.4 0z"/></svg></div>
+        <h3>Még csak tervezem a vásárlást</h3>
+        <p>Felmérjük az önerődet, az elérhető támogatásokat és az előzetes hitelképességedet, mielőtt ingatlant keresnél.</p>
+        <a class="btn" href="#kapcsolat" data-topic="Lakásvásárlás – még csak tervezem">Erről kérdeznék</a>
+      </div>
+      <div class="svc">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#3a9558" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg></div>
+        <h3>Lakáshitel</h3>
+        <p>Már megvan a kiszemelt ingatlan? Több bank ajánlatát hasonlítom össze, és végigkísérlek az igényléstől a folyósításig.</p>
+        <a class="btn" href="#kapcsolat" data-topic="Lakásvásárlás – már keresek ingatlant">Erről kérdeznék</a>
+      </div>
+      <div class="svc">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#3a9558" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg></div>
+        <h3>Hitelkiváltás</h3>
+        <p>Megnézzük, kiváltható-e a meglévő hiteled kedvezőbb feltételekkel, és mennyit nyerhetsz vele.</p>
+        <a class="btn" href="#kapcsolat" data-topic="Hitelkiváltás">Erről kérdeznék</a>
+      </div>
+      <div class="svc">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#3a9558" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5c-1.5 0-2.8 1.4-3 2-3.5-1.5-11-.3-11 5 0 1.8 0 3 2 4.5V20h4v-2h3v2h4v-4c1-.5 1.7-1 2-2h2v-4h-2c0-1-.5-1.5-1-2"/><path d="M2 9v1c0 1.1.9 2 2 2h1"/><path d="M16 11h.01"/></svg></div>
+        <h3>Lakástakarék és megtakarítás</h3>
+        <p>Hogyan dolgozhat az önerőd biztonságosan addig is, amíg megtalálod az otthonodat.</p>
+        <a class="btn" href="#kapcsolat" data-topic="Lakástakarék">Erről kérdeznék</a>
+      </div>
+    </div>
+    <div class="svc-note">
+      <div class="note-box"><b>A hitelközvetítés díjmentes</b>Az első egyeztetés és a bankfüggetlen hitelközvetítés számodra ingyenes, és nem kötelez semmire.</div>
+      <div class="note-box gold"><b>Teljes ügyintézés is kérhető</b>Választható komfortcsomagok 79 900 Ft-tól: ügyvéd, lakásbiztosítás, közműátírás és beköltözési adminisztráció koordinálása.</div>
+    </div>
+  </div>
+</section>
+
+<!-- HOGYAN MŰKÖDIK -->
+<section class="sec band" id="folyamat">
+  <div class="c">
+    <div class="sec-head">
+      <p class="kicker">Így dolgozunk együtt</p>
+      <h2>Három egyszerű <em>lépés</em></h2>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="step-n">1</div><h3>Díjmentes egyeztetés</h3><p>Átbeszéljük a céljaidat, az önerődet, a jövedelmedet és az elérhető támogatásokat. Kötelezettség nélkül.</p></div>
+      <div class="step"><div class="step-n">2</div><h3>Ajánlatok összehasonlítása</h3><p>Több bank ajánlatát vetem össze, és megmutatom, melyik illik hozzád hosszú távon is biztonságosan.</p></div>
+      <div class="step"><div class="step-n">3</div><h3>Végigkísérés a kulcsig</h3><p>Intézem a banki ügyintézést, és igény szerint a teljes adásvételt is koordináljuk a beköltözésig.</p></div>
+    </div>
+    <div class="center-cta">
+      <a class="btn" href="#kapcsolat">Kezdjük az első lépéssel</a>
+      <small>Díjmentes és kötelezettségmentes &middot; <a class="phone-link" href="tel:+36709307925">+36 70 930 7925</a></small>
+    </div>
+  </div>
+</section>
+
+<!-- RÓLAM -->
+<section class="sec about band" id="rolam">
+  <div class="c about-in">
+    <img src="https://admin.hitelnet.hu/users/data_sheet/20250130_DLS_websize-68.jpg" alt="Herczeg Mónika" loading="lazy">
+    <div>
+      <p class="kicker">Rólam</p>
+      <h2>Herczeg Mónika</h2>
+      <p>2012 óta dolgozom független hitelszakértőként, a Milion Financial kötelékében bankfüggetlen tanácsadóként. Nem egyetlen bank termékeit ajánlom, hanem azt keresem, ami a te helyzetedhez valóban a legjobban illik.</p>
+      <p>Nem csak a hitelt nézem: a teljes pénzügyi helyzetedet, az önerőt, a támogatásokat és igény esetén az ingatlanvásárlás teljes ügyintézését is.</p>
+      <div class="quote">&bdquo;Hogy ne maradj le a lehetőségeidről, és ne vállalj többet, mint ami hosszú távon biztonságos.&rdquo;</div>
+      <div class="about-ctas">
+        <a class="btn" href="#kapcsolat">Beszéljünk</a>
+        <a class="phone-link" href="tel:+36709307925">vagy hívj: +36 70 930 7925</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KAPCSOLAT -->
+<section class="sec contact band" id="kapcsolat">
+  <div class="c contact-in">
+    <div>
+      <p class="kicker" style="color:var(--green)">Kapcsolat</p>
+      <h2>Kérd az <em>ingyenes egyeztetést</em></h2>
+      <p class="lead">Töltsd ki az űrlapot, és felveszem veled a kapcsolatot. Akkor is, ha még csak tervezed a vásárlást.</p>
+      <ul class="contact-list">
+        <li><a href="tel:+36709307925"><span class="ic"><svg><use href="#i-phone"/></svg></span>+36 70 930 7925</a></li>
+        <li><a href="mailto:herczeg.monika@milion.hu"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg></span>herczeg.monika@milion.hu</a></li>
+        <li><span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>9700 Szombathely, Fő tér</span></li>
+      </ul>
+      <p class="contact-fine">Az előzetes hitelképesség-vizsgálat nem banki hitelígérvény. A támogatások jogosultságát a mindenkori szabályok és a banki ellenőrzés alapján véglegesítjük.</p>
+    </div>
+    <div class="form-card" id="formCard">
+      <h3>Miben segíthetek?</h3>
+      <p>Pár adat, és hamarosan jelentkezem.</p>
+      <form id="leadForm" novalidate>
+        <div class="field"><label for="f-topic">Téma</label>
+          <select id="f-topic" name="topic">
+            <option>Lakásvásárlás – még csak tervezem</option>
+            <option>Lakásvásárlás – már keresek ingatlant</option>
+            <option>Hitelkiváltás</option>
+            <option>Lakástakarék</option>
+            <option>Bankszámla</option>
+            <option>Egyéb</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-name">Név*</label><input type="text" id="f-name" name="name" required autocomplete="name"></div>
+        <div class="field"><label for="f-phone">Telefonszám*</label><input type="tel" id="f-phone" name="phone" required autocomplete="tel"></div>
+        <div class="field"><label for="f-email">E-mail*</label><input type="email" id="f-email" name="email" required autocomplete="email"></div>
+        <label class="field-check"><input type="checkbox" required> Elfogadom az <a href="#" style="color:var(--green-mid)">Adatkezelési tájékoztatót</a>.</label>
+        <button class="btn" type="submit">Kérem az ingyenes egyeztetést</button>
+      </form>
+      <div class="thanks"><h3>Köszönöm a megkeresést!</h3><p>Hamarosan felveszem veled a kapcsolatot az egyeztetés időpontjának egyeztetéséhez.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="ftr band">
+  <div class="c">
+    <div class="ftr-top">
+      <span>&copy; 2026 Milion Financial Kft. &middot; Herczeg Mónika, bankfüggetlen hitelszakértő</span>
+      <span>MNB nyilvántartási szám: 24846215</span>
+    </div>
+    <p class="legal">A Milion Financial Kft. független, bankfüggetlen pénzügyi közvetítő. A Milion Financial Kft. és a Milion Tréning Kft. egymástól önálló jogi személyek, közös tulajdonosi háttérrel. A feltüntetett díjak és csomagtartalmak tájékoztató jellegűek, a végleges feltételeket egyedi ajánlat tartalmazza. Az előzetes hitelképesség-vizsgálat nem minősül banki hitelígérvénynek.</p>
+  </div>
+</footer>
+
+<!-- MOBIL ALSÓ CTA SÁV -->
+<div class="mbar">
+  <a class="btn btn-ghost" href="tel:+36709307925"><svg><use href="#i-phone"/></svg>Hívás</a>
+  <a class="btn" href="#kapcsolat">Ingyenes egyeztetés</a>
+</div>
+
+<script>
+// Szolgáltatás-gombok: előre kiválasztják a témát az űrlapon
+document.querySelectorAll('[data-topic]').forEach(function(b){
+  b.addEventListener('click', function(){
+    var sel = document.getElementById('f-topic'), t = b.getAttribute('data-topic');
+    for (var i = 0; i < sel.options.length; i++) if (sel.options[i].text === t) sel.selectedIndex = i;
+  });
+});
+var form = document.getElementById('leadForm'), card = document.getElementById('formCard');
+form.addEventListener('submit', function(e){
+  e.preventDefault();
+  if (!form.checkValidity()) { form.reportValidity(); return; }
+  // TODO: kösd össze a tényleges beküldési végponttal (pl. GHL webhook) éles indulás előtt.
+  card.classList.add('done');
+});
+</script>
+</body>
+</html>
